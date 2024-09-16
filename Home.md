@@ -1,1 +1,1 @@
-# Bitácora de la asignatura de Mecatronica
+# Blog for the subject 'Mecatrónica'
